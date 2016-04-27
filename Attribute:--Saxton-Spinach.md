@@ -1,6 +1,3 @@
-Saxton Spinach
-==============
-
 Attributes for the "Saxton Spinach" custom attribute.
 
 Plugin name:
