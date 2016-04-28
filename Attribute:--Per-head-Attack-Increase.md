@@ -8,6 +8,9 @@ Attributes:
   (as percentage) and maximum speed increase (as percentage)
   * default "0.2 1.0": +20% ASI up to a +100% ASI (5 heads)  (I was too lazy to find sane defaults)
 
+Known issues:
+* On Demoman, the "heads" counter doesn't show.  The implemented workaround is to have an internal head counter.  Attaching the `decapitate type` attribute makes the decapitation HUD work, *but* also applies the Eyelander's effects.
+
 Example Attributes:
 
 	"attributes"
